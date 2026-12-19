@@ -2,6 +2,32 @@
 
 Full-stack MERN application for browsing PG rooms, submitting bed booking requests, and managing rooms & approvals.
 
+## Screenshots
+
+### Admin Console — PG Rooms & Booking Requests
+
+![Admin dashboard overview](./screenshots/admin-dashboard.png)
+
+### Booking Requests — Approve / Reject Workflow
+
+![Booking requests table](./screenshots/booking-requests.png)
+
+### Room Inventory Management
+
+![Room inventory table](./screenshots/room-inventory.png)
+
+### Resident — My Bookings
+
+![My bookings panel](./screenshots/my-bookings.png)
+
+### Browse Available PG Rooms — Search & Filters
+
+![Available PG rooms with filters](./screenshots/available-rooms-filters.png)
+
+### Room Cards — Request a Booking
+
+![Room cards with request booking button](./screenshots/room-cards.png)
+
 ## Tech Stack
 
 - **Frontend:** React.js (Vite), Tailwind CSS, React Router DOM, Axios, React Hook Form, React Hot Toast, Zustand, Lucide React
@@ -40,6 +66,7 @@ MINI_PG/
 ## Quick Start
 
 ### 1. Backend Setup
+
 ```bash
 cd backend
 cp .env.example .env
@@ -49,6 +76,7 @@ npm run dev
 ```
 
 ### 2. Frontend Setup
+
 ```bash
 cd frontend
 npm install

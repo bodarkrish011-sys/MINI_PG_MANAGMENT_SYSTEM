@@ -15,6 +15,7 @@ app.use(
     credentials: true,
   })
 );
+
 app.use(express.json());
 if (process.env.NODE_ENV !== 'test') {
   app.use(morgan('dev'));
@@ -24,7 +25,6 @@ app.get('/api/health', (_req, res) => {
   res.status(200).json({
     success: true,
     message: 'Mini PG API is running',
-    timestamp: new Date().toISOString(),
   });
 });
 
